@@ -98,7 +98,7 @@ export default function HeroSection() {
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
-                  href="https://forms.gle/sk57cEiq4qqCzKs68"
+                  href="https://forms.gle/XHvNRP3ubUYed7CJ7"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-primary px-7 py-3.5 text-base font-bold shadow-[0_0_20px_rgba(202,255,0,0.4)]"

@@ -113,7 +113,7 @@ export default function Navbar() {
           {/* Right: CTA + Mobile Hamburger */}
           <div className="flex items-center gap-3">
             <a
-              href="https://forms.gle/sk57cEiq4qqCzKs68"
+              href="https://forms.gle/XHvNRP3ubUYed7CJ7"
               target="_blank"
               rel="noopener noreferrer"
               className="hidden sm:inline-flex text-xs font-bold uppercase tracking-wider bg-neon-green text-pure-black hover:bg-net-white px-4 py-2 rounded transition-all shadow-[0_0_15px_rgba(202,255,0,0.35)]"
@@ -244,7 +244,7 @@ export default function Navbar() {
             <div className="w-full h-px bg-net-white/10 my-4"></div>
 
             <a
-              href="https://forms.gle/sk57cEiq4qqCzKs68"
+              href="https://forms.gle/XHvNRP3ubUYed7CJ7"
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileOpen(false)}

@@ -328,7 +328,7 @@ export default function QualifyingSection() {
                 <p style={{ fontFamily: 'DM Sans, sans-serif', fontSize: '15px', fontWeight: 'bold', color: '#CAFF00', marginBottom: '16px' }}>21-22 Nov</p>
               </div>
               <a
-                href="https://forms.gle/sk57cEiq4qqCzKs68"
+                href="https://forms.gle/XHvNRP3ubUYed7CJ7"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -378,7 +378,7 @@ export default function QualifyingSection() {
           </div>
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
             <a
-              href="https://forms.gle/sk57cEiq4qqCzKs68"
+              href="https://forms.gle/XHvNRP3ubUYed7CJ7"
               target="_blank"
               rel="noopener noreferrer"
               style={{

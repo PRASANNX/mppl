@@ -86,7 +86,7 @@ const DEFAULT_CONTENT: SiteContent = {
     { question: 'How many categories are there?', answer: 'MPPL features 15+ categories covering different age groups, skill levels, and formats to ensure everyone has a competitive bracket.' },
   ],
   whatsapp: '+91 91091 09051',
-  registrationLink: 'https://forms.gle/sk57cEiq4qqCzKs68',
+  registrationLink: 'https://forms.gle/XHvNRP3ubUYed7CJ7',
   instagramLink: 'https://www.instagram.com/mpplleague?igsh=MWd5MDMweHdmbnZ1dg==',
   announcementText: 'Leg 4 Indore registrations are now LIVE for 21-22 Nov! Register today.',
   founderName: 'Suryansh Yadav',

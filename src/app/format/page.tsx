@@ -99,7 +99,7 @@ export default function FormatPage() {
                 </p>
                 <div className="mt-4">
                   <a
-                    href="https://forms.gle/sk57cEiq4qqCzKs68"
+                    href="https://forms.gle/XHvNRP3ubUYed7CJ7"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-block bg-neon-orange text-pure-black font-bebas text-lg px-6 py-2.5 hover:bg-net-white transition-colors tracking-wider font-bold"
@@ -252,7 +252,7 @@ export default function FormatPage() {
             </div>
             <div className="flex flex-col sm:flex-row items-center gap-4 w-full md:w-auto">
               <a
-                href="https://forms.gle/sk57cEiq4qqCzKs68"
+                href="https://forms.gle/XHvNRP3ubUYed7CJ7"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary px-6 py-4 text-base font-bold inline-flex items-center justify-center gap-2 w-full sm:w-auto"

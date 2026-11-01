@@ -41,7 +41,7 @@ export default function CTASection() {
           {/* Buttons */}
           <div className="flex flex-col sm:flex-row items-center gap-4 mb-8">
             <a
-              href="https://forms.gle/sk57cEiq4qqCzKs68"
+              href="https://forms.gle/XHvNRP3ubUYed7CJ7"
               target="_blank"
               rel="noopener noreferrer"
               style={{ background: '#080808', color: '#CAFF00', border: '3px solid #080808' }}
