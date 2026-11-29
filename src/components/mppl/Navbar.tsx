@@ -114,12 +114,12 @@ export default function Navbar() {
 
           {/* Right: CTA + Mobile Hamburger */}
           <div className="flex items-center gap-3">
-            <a
+            <Link
               href="/leg-4-results"
               className="hidden sm:inline-flex text-xs font-bold uppercase tracking-wider bg-neon-green text-pure-black hover:bg-net-white px-4 py-2 rounded transition-all shadow-[0_0_15px_rgba(202,255,0,0.35)]"
             >
               View Results
-            </a>
+            </Link>
             <a
               href="https://forms.gle/5WBTzz4bEQmgDpF58"
               target="_blank"
@@ -251,7 +251,7 @@ export default function Navbar() {
               View All Results →
             </Link>
 
-            <
+            <a
               href="https://forms.gle/5WBTzz4bEQmgDpF58"
               target="_blank"
               rel="noopener noreferrer"
