@@ -53,9 +53,7 @@ const seniorCategoriesRight: Category[] = [
 function CategoryCard({ cat }: { cat: Category }) {
   return (
     <a
-      href="https://forms.gle/XHvNRP3ubUYed7CJ7"
-      target="_blank"
-      rel="noopener noreferrer"
+      href="/leg-4-results"
       className="block p-5 border-2 border-neon-green bg-pure-black text-net-white transition-all cursor-pointer group hover:bg-neon-green hover:text-pure-black"
     >
       <div className="flex justify-between items-start mb-6">
@@ -78,7 +76,7 @@ function CategoryCard({ cat }: { cat: Category }) {
           </div>
         </div>
         <span className="font-dm-sans text-[10px] font-bold uppercase tracking-widest px-2 py-1 bg-neon-green/10 text-neon-green rounded group-hover:bg-pure-black group-hover:text-neon-green transition-colors">
-          Register →
+          Results →
         </span>
       </div>
     </a>
@@ -132,12 +130,10 @@ export default function CategoriesSection() {
 
               <div className="mt-8">
                 <a
-                  href="https://forms.gle/XHvNRP3ubUYed7CJ7"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="/leg-4-results"
                   className="inline-block bg-pure-black text-neon-green font-bebas text-2xl px-6 py-3 border-2 border-pure-black hover:bg-net-white hover:text-pure-black transition-all shadow-[6px_6px_0px_rgba(0,0,0,0.3)] tracking-wide"
                 >
-                  REGISTER FOR LEG 4 →
+                  VIEW ALL RESULTS →
                 </a>
               </div>
             </div>
@@ -321,12 +317,10 @@ export default function CategoriesSection() {
                   </p>
                   <div className="mt-4">
                     <a
-                      href="https://forms.gle/XHvNRP3ubUYed7CJ7"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      href="/leg-4-results"
                       className="inline-block bg-neon-green text-pure-black font-bebas text-lg px-5 py-2.5 hover:bg-net-white transition-colors tracking-wider font-bold"
                     >
-                      Open Leg 4 Registration Form →
+                      View All Leg Results →
                     </a>
                   </div>
                 </div>

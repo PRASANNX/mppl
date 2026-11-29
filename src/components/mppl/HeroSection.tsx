@@ -90,20 +90,18 @@ export default function HeroSection() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mt-8 max-w-4xl relative z-10">
             <div>
               <div className="flex items-center gap-2 mb-3">
-                <span className="w-2.5 h-2.5 rounded-full bg-neon-green animate-pulse"></span>
-                <span className="font-dm-sans text-xs font-bold uppercase tracking-[3px] text-neon-green">Leg 4 Registrations Live</span>
+                <span className="w-2.5 h-2.5 rounded-full bg-neon-green"></span>
+                <span className="font-dm-sans text-xs font-bold uppercase tracking-[3px] text-neon-green">All 4 Qualifying Legs Concluded</span>
               </div>
               <p className="font-dm-sans text-lg text-net-white/90 leading-relaxed">
-                Registrations are now open for <span className="text-neon-green font-bold">Leg 4 Indore (21–22 Nov)</span>! Secure your category spot today.
+                All 4 qualifying legs have concluded! Explore the <span className="text-neon-green font-bold">Leg 1–4 Winners &amp; Runners-Up</span> heading to the official MPPL Player Auction.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
-                  href="https://forms.gle/XHvNRP3ubUYed7CJ7"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="/leg-4-results"
                   className="btn-primary px-7 py-3.5 text-base font-bold shadow-[0_0_20px_rgba(202,255,0,0.4)]"
                 >
-                  Register For Leg 4 →
+                  View All Results →
                 </a>
                 <a
                   href="https://forms.gle/5WBTzz4bEQmgDpF58"

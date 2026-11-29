@@ -3,7 +3,7 @@
 import Navbar from "@/components/mppl/Navbar";
 import Footer from "@/components/mppl/Footer";
 import Link from "next/link";
-import { Trophy, Award, Gavel, MapPin, CheckCircle2, ArrowRight, AlertTriangle } from "lucide-react";
+import { Trophy, Award, Gavel, MapPin, CheckCircle2, ArrowRight } from "lucide-react";
 
 export default function FormatPage() {
   return (
@@ -71,8 +71,8 @@ export default function FormatPage() {
               {[
                 { leg: "Leg 1", city: "Indore", detail: "Aug 21, 22, 23 — Concluded ✓" },
                 { leg: "Leg 2", city: "Bhopal", detail: "Sept 25, 26, 27 — Concluded ✓" },
-                { leg: "Leg 3", city: "Gwalior", detail: "23-24, 25 Oct — Concluded ✓" },
-                { leg: "Leg 4", city: "Indore", detail: "21-22 Nov — Registrations Live!" },
+                { leg: "Leg 3", city: "Gwalior", detail: "Oct 23, 24, 25 — Concluded ✓" },
+                { leg: "Leg 4", city: "Indore", detail: "Nov 21-22 — Concluded ✓" },
               ].map((item, idx) => (
                 <div key={idx} className="bg-[#161616] p-5 border border-neon-green/30">
                   <div className="font-dm-sans text-xs font-bold text-neon-green uppercase tracking-widest mb-1">{item.leg}</div>
@@ -83,29 +83,27 @@ export default function FormatPage() {
             </div>
 
             {/* Category Registration & Closure Notice */}
-            <div className="bg-[#161616] border-2 border-neon-orange p-6 flex flex-col sm:flex-row items-start gap-4">
-              <div className="w-10 h-10 rounded-full bg-neon-orange/10 border border-neon-orange flex items-center justify-center shrink-0">
-                <AlertTriangle className="text-neon-orange" size={22} />
+            <div className="bg-[#161616] border-2 border-neon-green p-6 flex flex-col sm:flex-row items-start gap-4">
+              <div className="w-10 h-10 rounded-full bg-neon-green/10 border border-neon-green flex items-center justify-center shrink-0">
+                <CheckCircle2 className="text-neon-green" size={22} />
               </div>
               <div>
-                <span className="font-dm-sans text-xs font-bold text-neon-orange uppercase tracking-widest block mb-1">
-                  Official Category Rule
+                <span className="font-dm-sans text-xs font-bold text-neon-green uppercase tracking-widest block mb-1">
+                  All Legs Concluded
                 </span>
                 <h3 className="font-bebas text-2xl text-net-white mb-2 tracking-wide uppercase">
-                  Zero-Registration Category Closure
+                  Qualifying Rounds Complete
                 </h3>
                 <p className="font-dm-sans text-sm text-net-white/80 leading-relaxed">
-                  In whichever category there are no registrations, that category will be closed. Players may register in a maximum of 3 categories per leg.
+                  All 4 qualifying legs have been successfully concluded. Winners and Runners-Up from every category across all legs have qualified for the official MPPL Player Auction. Stay tuned for the auction announcement!
                 </p>
-                <div className="mt-4">
-                  <a
-                    href="https://forms.gle/XHvNRP3ubUYed7CJ7"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-block bg-neon-orange text-pure-black font-bebas text-lg px-6 py-2.5 hover:bg-net-white transition-colors tracking-wider font-bold"
+                <div className="mt-4 flex flex-wrap gap-3">
+                  <Link
+                    href="/leg-4-results"
+                    className="inline-block bg-neon-green text-pure-black font-bebas text-lg px-6 py-2.5 hover:bg-net-white transition-colors tracking-wider font-bold"
                   >
-                    REGISTER FOR LEG 4 NOW →
-                  </a>
+                    VIEW LATEST RESULTS →
+                  </Link>
                 </div>
               </div>
             </div>
@@ -247,18 +245,16 @@ export default function FormatPage() {
           {/* CTA Footer Links */}
           <div className="flex flex-col md:flex-row items-center justify-between gap-6 bg-pure-black p-8 border-2 border-neon-green">
             <div>
-              <h3 className="font-bebas text-3xl text-net-white mb-1">GET INVOLVED WITH MPPL</h3>
-              <p className="font-dm-sans text-sm text-net-white/70">Register as a player or apply for franchise ownership &amp; brand sponsorship.</p>
+              <h3 className="font-bebas text-3xl text-net-white mb-1">ALL QUALIFYING LEGS CONCLUDED</h3>
+              <p className="font-dm-sans text-sm text-net-white/70">View results from all 4 legs or apply for franchise ownership &amp; brand sponsorship.</p>
             </div>
             <div className="flex flex-col sm:flex-row items-center gap-4 w-full md:w-auto">
-              <a
-                href="https://forms.gle/XHvNRP3ubUYed7CJ7"
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href="/leg-4-results"
                 className="btn-primary px-6 py-4 text-base font-bold inline-flex items-center justify-center gap-2 w-full sm:w-auto"
               >
-                Register For Leg 4 →
-              </a>
+                View Leg 4 Results →
+              </Link>
               <a
                 href="https://forms.gle/5WBTzz4bEQmgDpF58"
                 target="_blank"

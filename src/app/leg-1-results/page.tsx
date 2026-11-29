@@ -86,7 +86,7 @@ export default function Leg1ResultsPage() {
             href="/leg-2-results"
             className="group inline-flex items-center gap-2 font-dm-sans text-xs font-bold uppercase tracking-[3px] text-neon-green hover:text-net-white transition-colors duration-300 mb-8"
           >
-            View Leg 2 Results (Latest)
+            View Leg 2 Results
             <ArrowRight
               size={14}
               className="transition-transform duration-300 group-hover:translate-x-1"

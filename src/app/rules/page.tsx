@@ -148,14 +148,12 @@ export default function RulesPage() {
                 In whichever category there are no registrations, that category will be closed. Players must register before the cutoff deadline to ensure their category remains active in the tournament schedule.
               </p>
               <div className="mt-4">
-                <a
-                  href="https://forms.gle/XHvNRP3ubUYed7CJ7"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  href="/leg-4-results"
                   className="inline-block bg-neon-orange text-pure-black font-bebas text-lg px-6 py-2.5 hover:bg-net-white transition-colors tracking-wider font-bold"
                 >
-                  REGISTER FOR LEG 4 (INDORE) →
-                </a>
+                  VIEW ALL LEG RESULTS →
+                </Link>
               </div>
             </div>
           </div>

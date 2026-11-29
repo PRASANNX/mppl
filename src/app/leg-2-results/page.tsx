@@ -5,7 +5,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Navbar from '@/components/mppl/Navbar';
 import Footer from '@/components/mppl/Footer';
-import { Trophy, Medal, ChevronDown, ArrowLeft } from 'lucide-react';
+import { Trophy, Medal, ChevronDown, ArrowLeft, ArrowRight } from 'lucide-react';
 
 const categories = [
   {
@@ -126,17 +126,29 @@ export default function Leg2ResultsPage() {
         </div>
 
         <div className="max-w-[1300px] mx-auto px-5 lg:px-10 relative z-10">
-          {/* ── Back Link ── */}
-          <Link
-            href="/leg-1-results"
-            className="group inline-flex items-center gap-2 font-dm-sans text-xs font-bold uppercase tracking-[3px] text-net-white/40 hover:text-neon-orange transition-colors duration-300 mb-8"
-          >
-            <ArrowLeft
-              size={14}
-              className="transition-transform duration-300 group-hover:-translate-x-1"
-            />
-            View Leg 1 Results
-          </Link>
+          {/* ── Navigation Links ── */}
+          <div className="flex items-center justify-between mb-8">
+            <Link
+              href="/leg-1-results"
+              className="group inline-flex items-center gap-2 font-dm-sans text-xs font-bold uppercase tracking-[3px] text-net-white/40 hover:text-neon-orange transition-colors duration-300"
+            >
+              <ArrowLeft
+                size={14}
+                className="transition-transform duration-300 group-hover:-translate-x-1"
+              />
+              View Leg 1 Results
+            </Link>
+            <Link
+              href="/leg-3-results"
+              className="group inline-flex items-center gap-2 font-dm-sans text-xs font-bold uppercase tracking-[3px] text-neon-green hover:text-net-white transition-colors duration-300"
+            >
+              View Leg 3 Results
+              <ArrowRight
+                size={14}
+                className="transition-transform duration-300 group-hover:translate-x-1"
+              />
+            </Link>
+          </div>
 
           {/* ── Hero Header ── */}
           <div className="mb-16 md:mb-24">

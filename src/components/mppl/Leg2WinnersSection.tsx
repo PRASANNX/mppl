@@ -178,7 +178,7 @@ export default function Leg2WinnersSection() {
               <div className="flex items-center gap-3 mb-5">
                 <div className="w-10 h-[2px] bg-neon-green shadow-glow-green" />
                 <span className="font-dm-sans text-xs font-bold uppercase tracking-[5px] text-neon-green">
-                  Leg 2 — The Rising Stars
+                  All 4 Legs — Concluded
                 </span>
               </div>
               <h2 className="font-bebas text-[clamp(42px,7vw,80px)] leading-[0.9] text-net-white uppercase tracking-tight">
@@ -201,12 +201,32 @@ export default function Leg2WinnersSection() {
             {/* View All Links */}
             <div className="flex flex-col gap-2 self-start md:self-auto">
               <Link
-                href="/leg-2-results"
+                href="/leg-4-results"
                 className="group inline-flex items-center gap-2 font-dm-sans text-sm font-bold uppercase tracking-[3px] text-neon-green hover:text-net-white transition-colors duration-300"
+              >
+                View Leg 4 Results (Latest)
+                <ArrowRight
+                  size={16}
+                  className="transition-transform duration-300 group-hover:translate-x-1"
+                />
+              </Link>
+              <Link
+                href="/leg-3-results"
+                className="group inline-flex items-center gap-2 font-dm-sans text-[11px] font-bold uppercase tracking-[3px] text-net-white/40 hover:text-neon-orange transition-colors duration-300"
+              >
+                View Leg 3 Results
+                <ArrowRight
+                  size={13}
+                  className="transition-transform duration-300 group-hover:translate-x-1"
+                />
+              </Link>
+              <Link
+                href="/leg-2-results"
+                className="group inline-flex items-center gap-2 font-dm-sans text-[11px] font-bold uppercase tracking-[3px] text-net-white/40 hover:text-neon-orange transition-colors duration-300"
               >
                 View Leg 2 Results
                 <ArrowRight
-                  size={16}
+                  size={13}
                   className="transition-transform duration-300 group-hover:translate-x-1"
                 />
               </Link>

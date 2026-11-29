@@ -302,50 +302,50 @@ export default function QualifyingSection() {
               </div>
             </div>
 
-            {/* Leg 4: Indore */}
+            {/* Leg 4: Indore — CONCLUDED */}
             <div style={{
               background: '#080808',
-              border: '3px solid #080808',
+              border: '3px solid rgba(255,255,255,0.15)',
               padding: '28px',
-              color: '#FBFBFB',
+              color: '#ffffff',
               display: 'flex',
               flexDirection: 'column',
               justifyContent: 'space-between',
-              boxShadow: '8px 8px 0px rgba(0,0,0,0.3)'
+              boxShadow: '10px 10px 0px rgba(0,0,0,0.15)',
+              opacity: 0.6,
+              position: 'relative' as const
             }}>
+              <div style={{
+                position: 'absolute' as const,
+                top: '12px',
+                right: '12px',
+                background: '#ff4444',
+                color: '#ffffff',
+                fontFamily: 'DM Sans, sans-serif',
+                fontSize: '10px',
+                fontWeight: 'bold',
+                padding: '4px 10px',
+                textTransform: 'uppercase' as const,
+                letterSpacing: '2px',
+                borderRadius: '2px'
+              }}>CONCLUDED</div>
               <div>
                 <span style={{
                   fontFamily: 'DM Sans, sans-serif',
                   fontSize: '11px',
                   fontWeight: 'bold',
-                  background: '#CAFF00',
-                  color: '#080808',
+                  background: 'rgba(255,255,255,0.15)',
+                  color: 'rgba(255,255,255,0.5)',
                   padding: '4px 10px',
-                  textTransform: 'uppercase',
+                  textTransform: 'uppercase' as const,
                   letterSpacing: '1px'
-                }}>LEG 4 — INDORE · LIVE</span>
-                <h4 style={{ fontFamily: 'Bebas Neue, sans-serif', fontSize: '36px', marginTop: '20px', marginBottom: '6px', color: '#FBFBFB' }}>INDORE</h4>
-                <p style={{ fontFamily: 'DM Sans, sans-serif', fontSize: '15px', fontWeight: 'bold', color: '#CAFF00', marginBottom: '16px' }}>21-22 Nov</p>
+                }}>LEG 4 — INDORE</span>
+                <h4 style={{ fontFamily: 'Bebas Neue, sans-serif', fontSize: '36px', marginTop: '20px', marginBottom: '6px', color: 'rgba(255,255,255,0.5)' }}>INDORE</h4>
+                <p style={{ fontFamily: 'DM Sans, sans-serif', fontSize: '15px', fontWeight: 'bold', color: 'rgba(255,255,255,0.5)', marginBottom: '16px' }}>Nov 21-22</p>
               </div>
-              <a
-                href="https://forms.gle/XHvNRP3ubUYed7CJ7"
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{
-                  background: '#CAFF00',
-                  color: '#080808',
-                  fontFamily: 'Bebas Neue, sans-serif',
-                  fontSize: '18px',
-                  letterSpacing: '1px',
-                  padding: '12px 18px',
-                  textAlign: 'center',
-                  textDecoration: 'none',
-                  display: 'inline-block',
-                  fontWeight: 'bold'
-                }}
-              >
-                REGISTER NOW →
-              </a>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '13px', fontFamily: 'DM Sans, sans-serif', color: 'rgba(255,255,255,0.4)', fontWeight: 'bold' }}>
+                ✓ Completed
+              </div>
             </div>
 
           </div>
@@ -368,33 +368,28 @@ export default function QualifyingSection() {
               fontFamily: 'Bebas Neue, sans-serif',
               fontSize: '28px',
               color: '#080808'
-            }}>🏓 LEG 4 INDORE REGISTRATIONS ARE LIVE!</div>
+            }}>🏓 ALL 4 QUALIFYING LEGS CONCLUDED!</div>
             <div style={{
               fontFamily: 'DM Sans, sans-serif',
               fontSize: '14px',
               color: 'rgba(0,0,0,0.7)',
               fontWeight: 'bold'
-            }}>21–22 Nov. Winners &amp; Runners-Up qualify for the official MPPL Player Auction.</div>
+            }}>All Winners &amp; Runners-Up have qualified for the official MPPL Player Auction. Stay tuned!</div>
           </div>
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-            <a
-              href="https://forms.gle/XHvNRP3ubUYed7CJ7"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                background: '#080808',
-                color: '#CAFF00',
-                border: '2px solid #080808',
-                padding: '14px 24px',
-                borderRadius: '4px',
-                fontFamily: 'Bebas Neue, sans-serif',
-                fontSize: '18px',
-                letterSpacing: '1px',
-                cursor: 'pointer',
-                textDecoration: 'none',
-                fontWeight: 'bold'
-              }}
-            >REGISTER FOR LEG 4 →</a>
+            <Link href="/leg-4-results" style={{
+              background: '#080808',
+              color: '#CAFF00',
+              border: '2px solid #080808',
+              padding: '14px 24px',
+              borderRadius: '4px',
+              fontFamily: 'Bebas Neue, sans-serif',
+              fontSize: '18px',
+              letterSpacing: '1px',
+              cursor: 'pointer',
+              textDecoration: 'none',
+              fontWeight: 'bold'
+            }}>VIEW ALL RESULTS →</Link>
             <Link href="/format" style={{
               background: '#ffffff',
               color: '#080808',
