@@ -2,6 +2,7 @@
 
 import Navbar from "@/components/mppl/Navbar";
 import Footer from "@/components/mppl/Footer";
+import Link from "next/link";
 import { Scale, Shield, Eye, AlertTriangle, Award } from "lucide-react";
 
 export default function RulesPage() {
