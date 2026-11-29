@@ -17,10 +17,10 @@ const config: Config = {
     },
     extend: {
       fontFamily: {
-        bebas: ["var(--font-bebas)", "sans-serif"],
-        "dm-sans": ["var(--font-dm-sans)", "sans-serif"],
-        montserrat: ["var(--font-montserrat)", "sans-serif"],
-        hind: ["var(--font-hind)", "sans-serif"],
+        bebas: ["var(--font-bebas)", "'Bebas Neue'", "sans-serif"],
+        "dm-sans": ["var(--font-dm-sans)", "'DM Sans'", "sans-serif"],
+        montserrat: ["var(--font-montserrat)", "'Montserrat'", "sans-serif"],
+        hind: ["var(--font-hind)", "'Hind'", "sans-serif"],
       },
       colors: {
         "deep-court": "#0D0B1F",
