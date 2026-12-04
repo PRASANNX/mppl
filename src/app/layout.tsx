@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Bebas_Neue, DM_Sans, Montserrat, Hind } from "next/font/google";
+import { Bebas_Neue, DM_Sans, Montserrat } from "next/font/google";
 import "./globals.css";
 import { AuthProvider } from "@/components/auth/auth-provider";
 import { Providers } from "./providers";
@@ -15,7 +15,7 @@ const bebas = Bebas_Neue({
 const dmSans = DM_Sans({
   subsets: ["latin"],
   variable: "--font-dm-sans",
-  weight: ["400", "500", "700"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
@@ -23,13 +23,6 @@ const montserrat = Montserrat({
   subsets: ["latin"],
   variable: "--font-montserrat",
   weight: ["700", "800", "900"],
-  display: "swap",
-});
-
-const hind = Hind({
-  subsets: ["devanagari", "latin"],
-  variable: "--font-hind",
-  weight: ["700"],
   display: "swap",
 });
 
@@ -62,15 +55,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning className="dark">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap"
-          rel="stylesheet"
-        />
-      </head>
-      <body className={`${bebas.variable} ${dmSans.variable} ${montserrat.variable} ${hind.variable} font-sans bg-deep-court text-net-white section-noise`}>
+      <body className={`${bebas.variable} ${dmSans.variable} ${montserrat.variable} bg-deep-court text-net-white section-noise`}>
         <CustomCursor />
         <Providers>
           <AuthProvider>{children}</AuthProvider>

@@ -82,15 +82,20 @@
 
   html {
     scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
   }
 
   body {
     background-color: var(--deep-court);
     color: var(--net-white);
-    font-family: var(--font-dm-sans), 'DM Sans', sans-serif;
+    font-family: var(--font-dm-sans), 'DM Sans', system-ui, sans-serif;
     font-weight: 400;
     font-size: 16px;
     line-height: 1.6;
+    letter-spacing: -0.011em;
+    font-optical-sizing: auto;
+    font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -98,6 +103,9 @@
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-bebas), 'Bebas Neue', sans-serif;
+    /* Bebas Neue ships a single weight — pin it so bold utility classes
+       can't fake-bold the condensed display face */
+    font-weight: 400;
     text-transform: uppercase;
     letter-spacing: 0.02em;
     line-height: 1.0;
@@ -109,10 +117,16 @@
   h3 { font-size: clamp(24px, 4vw, 48px); }
 
   p {
-    font-family: var(--font-dm-sans), 'DM Sans', sans-serif;
+    font-family: var(--font-dm-sans), 'DM Sans', system-ui, sans-serif;
     font-size: clamp(15px, 1.5vw, 18px);
     line-height: 1.7;
+    letter-spacing: -0.011em;
     color: rgba(245, 245, 245, 0.75);
+  }
+
+  ::selection {
+    background-color: var(--neon-green);
+    color: var(--pure-black);
   }
 
   *:focus-visible {
