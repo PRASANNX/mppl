@@ -38,9 +38,9 @@ export default function FormatSection() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8 relative z-10">
             {[
               { num: '01', title: 'QUALIFYING ROUNDS', desc: '4 legs across Indore, Bhopal & more. Winner & Runner-up of each category qualify.', icon: <MapPin size={24} className="text-neon-orange" /> },
-              { num: '02', title: 'PLAYER AUCTIONS', desc: '192 total qualified players enter the MPPL auction pool. 8 franchises. One draft.', icon: <Gavel size={24} className="text-net-white" /> },
+              { num: '02', title: 'PLAYER AUCTIONS', desc: '128 total qualified players (16 per team) enter the MPPL auction pool. 8 franchises. One draft.', icon: <Gavel size={24} className="text-net-white" /> },
               { num: '03', title: 'LEAGUE MATCHES', desc: '8 franchise squads. 15+ categories. Intense league championship matches.', icon: <Swords size={24} className="text-net-white" /> },
-              { num: '04', title: 'GRAND FINALS', desc: 'One court. One champion. ₹18 Lakhs prize pool. One franchise takes the crown.', icon: <Crown size={24} className="text-neon-green" /> }
+              { num: '04', title: 'GRAND FINALS', desc: 'One court. One champion. ₹18 Lakhs prize pool with ₹10 Lakhs franchise prize money. One franchise takes the crown.', icon: <Crown size={24} className="text-neon-green" /> }
             ].map((step, i) => (
               <div key={i} className="flex flex-col items-center relative group">
                 <div className="w-24 h-24 rounded-full bg-pure-black border-4 border-neon-orange flex items-center justify-center mb-6 shadow-[0_0_30px_rgba(0,0,0,0.2)] group-hover:scale-110 transition-transform">
@@ -73,7 +73,7 @@ export default function FormatSection() {
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 size={15} className="text-neon-green shrink-0" />
-                <span className="font-dm-sans text-xs text-net-white/80">192 total players in the draft pool</span>
+                <span className="font-dm-sans text-xs text-net-white/80">128 total players in the draft pool (16 per team)</span>
               </div>
             </div>
           </div>
@@ -82,19 +82,19 @@ export default function FormatSection() {
           <div className="bg-pure-black text-net-white p-8 border-2 border-pure-black shadow-[8px_8px_0px_rgba(0,0,0,0.4)] flex flex-col gap-5">
             <div className="flex items-center gap-3">
               <Gavel className="text-neon-green shrink-0" size={26} />
-              <h3 className="font-bebas text-2xl tracking-wide">VIRTUAL PLAYER AUCTION</h3>
+              <h3 className="font-bebas text-2xl tracking-wide">REAL + VIRTUAL MONEY AUCTION</h3>
             </div>
             <p className="font-dm-sans text-sm text-net-white/70 leading-relaxed">
-              After all 4 legs conclude, an official <strong className="text-neon-green">MPPL Player Auction</strong> takes place. 8 franchises bid with a virtual currency purse to build their balanced championship squad.
+              After all 4 legs conclude, an official <strong className="text-neon-green">MPPL Player Auction</strong> takes place. 8 franchises bid using a purse of <strong className="text-neon-green">real money + virtual money</strong> to build their balanced championship squad.
             </p>
             <div className="flex flex-col gap-2 mt-auto">
               <div className="flex items-center gap-2">
                 <CheckCircle2 size={15} className="text-neon-green shrink-0" />
-                <span className="font-dm-sans text-xs text-net-white/80">8 franchise squads formed via auction</span>
+                <span className="font-dm-sans text-xs text-net-white/80">8 franchise squads of 16 players formed via auction</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 size={15} className="text-neon-green shrink-0" />
-                <span className="font-dm-sans text-xs text-net-white/80">Strategic bidding for top talent</span>
+                <span className="font-dm-sans text-xs text-net-white/80">128 players bid for using real + virtual money</span>
               </div>
             </div>
           </div>
@@ -107,7 +107,7 @@ export default function FormatSection() {
             </div>
             <div className="flex flex-col gap-2 font-dm-sans text-sm mt-1">
               <p className="text-net-white/80 leading-relaxed">
-                MPPL offers a total prize pool of <strong className="text-neon-orange">₹18 Lakhs+</strong>.
+                MPPL offers a total prize pool of <strong className="text-neon-orange">₹18 Lakhs+</strong>, including <strong className="text-neon-orange">₹10 Lakhs franchise prize money</strong>.
               </p>
             </div>
           </div>

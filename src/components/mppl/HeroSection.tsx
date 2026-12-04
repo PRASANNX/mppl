@@ -127,6 +127,10 @@ export default function HeroSection() {
                 <div className="font-bebas text-5xl md:text-7xl text-neon-orange leading-none">8</div>
                 <div className="font-dm-sans text-xs font-bold uppercase tracking-[3px] text-net-white/90 mt-1">Franchise Teams</div>
               </div>
+              <div className="mt-6">
+                <div className="font-bebas text-5xl md:text-7xl text-neon-orange leading-none">128</div>
+                <div className="font-dm-sans text-xs font-bold uppercase tracking-[3px] text-net-white/90 mt-1">Draft Players · 16 Per Team</div>
+              </div>
             </div>
           </div>
           

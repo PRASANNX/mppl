@@ -16,12 +16,12 @@ const faqs = [
   {
     question: 'How does the player auction work?',
     answer:
-      'After the qualifying rounds, top-performing players will be drafted into franchise teams through a live auction process.',
+      'After the qualifying rounds, 128 qualified players are drafted into 8 franchise teams — 16 players per squad — through a live auction where franchises bid with real money + virtual money.',
   },
   {
     question: 'What is the total prize pool?',
     answer:
-      'The total prize pool for MPPL 2026 is ₹18 Lac+, distributed across multiple categories and placements.',
+      'The total prize pool for MPPL 2026 is ₹18 Lac+, including ₹10 Lakhs franchise prize money.',
   },
   {
     question: 'When does MPPL start?',

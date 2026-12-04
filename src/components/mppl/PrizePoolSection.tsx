@@ -29,7 +29,7 @@ export default function PrizePoolSection() {
             </div>
             
             <p className="font-dm-sans text-xl md:text-2xl text-net-white/60 font-bold leading-relaxed mt-12 max-w-lg">
-              The highest stakes in regional pickleball history. Play for the glory. Play for the crown.
+              The highest stakes in regional pickleball history — including <span className="text-neon-green">₹10 Lakhs franchise prize money</span>. Play for the glory. Play for the crown.
             </p>
           </div>
 
@@ -42,6 +42,14 @@ export default function PrizePoolSection() {
             <p className="font-dm-sans text-sm font-bold uppercase tracking-[4px] text-net-white/60 group-hover:text-pure-black/70 transition-colors">
               Total Prize Pool
             </p>
+            <div className="w-full border-t-2 border-neon-green/30 group-hover:border-pure-black/20 mt-8 pt-6 transition-colors">
+              <div className="font-bebas text-4xl md:text-5xl text-neon-green group-hover:text-pure-black transition-colors tracking-wide">
+                ₹10L
+              </div>
+              <p className="font-dm-sans text-[11px] md:text-xs font-bold uppercase tracking-[3px] text-net-white/60 group-hover:text-pure-black/70 transition-colors mt-1">
+                Franchise Prize Money
+              </p>
+            </div>
           </div>
 
         </div>

@@ -80,8 +80,8 @@ const DEFAULT_CONTENT: SiteContent = {
   faqs: [
     { question: 'Who can participate in MPPL?', answer: 'MPPL is open for everyone aged 10 to 60 years — from complete beginners to professional players. All skill levels are welcome.' },
     { question: 'Where are the qualifying rounds held?', answer: '4 qualifying rounds will be held across 4 different cities in Madhya Pradesh. Exact venues will be announced soon.' },
-    { question: 'How does the player auction work?', answer: 'After the qualifying rounds, top-performing players will be drafted into franchise teams through a live auction process.' },
-    { question: 'What is the total prize pool?', answer: 'The total prize pool for MPPL 2026 is ₹18 Lac+, distributed across multiple categories and placements.' },
+    { question: 'How does the player auction work?', answer: 'After the qualifying rounds, 128 qualified players are drafted into 8 franchise teams — 16 players per squad — through a live auction where franchises bid with real money + virtual money.' },
+    { question: 'What is the total prize pool?', answer: 'The total prize pool for MPPL 2026 is ₹18 Lac+, including ₹10 Lakhs franchise prize money.' },
     { question: 'When does MPPL start?', answer: 'The qualifying rounds are planned to start in August 2026. Exact dates and registration details will be announced on our social channels.' },
     { question: 'How many categories are there?', answer: 'MPPL features 15+ categories covering different age groups, skill levels, and formats to ensure everyone has a competitive bracket.' },
   ],
@@ -258,7 +258,7 @@ export default function CPanelPage() {
   const stats = [
     { label: 'Qualifying Legs', val: '4', sub: `${confirmedLegs} confirmed`, icon: MapPin, color: 'text-neon-orange' },
     { label: 'Prize Pool', val: content.prizePool, sub: 'Total distribution', icon: Trophy, color: 'text-yellow-400' },
-    { label: 'Draft Pool', val: '192', sub: 'Qualified players', icon: Users, color: 'text-neon-green' },
+    { label: 'Draft Pool', val: '128', sub: 'Qualified players · 16 per team', icon: Users, color: 'text-neon-green' },
     { label: 'Franchise Squads', val: '8', sub: 'League teams', icon: Globe, color: 'text-blue-400' },
   ];
 

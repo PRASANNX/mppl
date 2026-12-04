@@ -43,8 +43,8 @@ export default function FormatPage() {
             {[
               { title: "Franchise-Based", desc: "Professional league model with 8 dedicated franchise squads." },
               { title: "4 Legs", desc: "Competitive qualifying legs across MP to select top contenders." },
-              { title: "Virtual Auction", desc: "192 qualified players enter the official draft auction pool." },
-              { title: "₹18 Lakhs+ Pool", desc: "Substantial cash prizes for both players and franchise owners." },
+              { title: "Real + Virtual Auction", desc: "128 qualified players (16 per team) enter the official draft auction pool." },
+              { title: "₹18 Lakhs+ Pool", desc: "Includes ₹10 Lakhs franchise prize money, plus cash prizes for players." },
             ].map((item, index) => (
               <div key={index} className="bg-pure-black border-2 border-neon-orange/40 p-6 flex flex-col justify-between hover:border-neon-orange transition-all">
                 <div className="font-bebas text-3xl text-neon-orange mb-2">0{index + 1}</div>
@@ -189,7 +189,7 @@ export default function FormatPage() {
             <div className="bg-neon-orange/10 border border-neon-orange p-4 rounded flex items-start gap-3">
               <CheckCircle2 className="text-neon-orange shrink-0 mt-1" size={20} />
               <p className="font-dm-sans text-sm text-net-white/90">
-                <strong className="text-neon-orange">Total Draft Pool:</strong> A total of <strong>192 qualified players</strong> (Winners and Runners-up across all legs) will enter the auction after all four qualifying legs conclude.
+                <strong className="text-neon-orange">Total Draft Pool:</strong> A total of <strong>128 qualified players</strong> (Winners and Runners-up across all legs) will enter the auction after all four qualifying legs conclude — <strong>16 players per franchise</strong>.
               </p>
             </div>
           </div>
@@ -208,11 +208,11 @@ export default function FormatPage() {
               </li>
               <li className="flex items-start gap-3">
                 <div className="w-2 h-2 rounded-full bg-neon-green mt-2.5 shrink-0"></div>
-                <span><strong>Auction Purse:</strong> Participating franchises will receive a virtual currency auction budget to construct their roster.</span>
+                <span><strong>Auction Purse:</strong> Participating franchises will receive a purse of <strong>real money + virtual money</strong> to construct their roster.</span>
               </li>
               <li className="flex items-start gap-3">
                 <div className="w-2 h-2 rounded-full bg-neon-green mt-2.5 shrink-0"></div>
-                <span><strong>Competitive Bidding:</strong> Franchises will bid strategically for the 192 qualified players to build balanced squads.</span>
+                <span><strong>Competitive Bidding:</strong> Franchises will bid strategically for the 128 qualified players to build balanced 16-player squads.</span>
               </li>
               <li className="flex items-start gap-3">
                 <div className="w-2 h-2 rounded-full bg-neon-green mt-2.5 shrink-0"></div>
@@ -231,6 +231,10 @@ export default function FormatPage() {
             <div className="bg-[#161616] border border-neon-orange p-10 md:p-16 text-center">
               <div className="font-bebas text-[clamp(80px,14vw,160px)] leading-none text-neon-orange">₹18L+</div>
               <div className="font-dm-sans text-sm md:text-base font-bold uppercase tracking-[4px] text-net-white/70 mt-4">Total Prize Pool</div>
+              <div className="mt-8 pt-6 border-t-2 border-neon-orange/30 inline-block w-full">
+                <div className="font-bebas text-5xl md:text-7xl leading-none text-neon-green">₹10L</div>
+                <div className="font-dm-sans text-xs md:text-sm font-bold uppercase tracking-[4px] text-net-white/70 mt-2">Franchise Prize Money</div>
+              </div>
             </div>
           </div>
 

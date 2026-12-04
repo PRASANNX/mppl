@@ -5,8 +5,8 @@ import { useEffect, useRef, useState } from 'react';
 const STATS = [
   { value: '18L+', label: 'Prize Pool', prefix: '₹' },
   { value: '8', label: 'Teams', prefix: '' },
-  { value: '15+', label: 'Categories', prefix: '' },
-  { value: '4', label: 'Cities', prefix: '' },
+  { value: '128', label: 'Players', prefix: '' },
+  { value: '16', label: 'Per Team', prefix: '' },
 ];
 
 export default function StatsBar() {

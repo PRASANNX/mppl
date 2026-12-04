@@ -78,7 +78,7 @@ export default function QualifyingSection() {
             {
               num: '02',
               title: 'PLAYER AUCTIONS',
-              desc: '192 total qualified players enter the MPPL auction pool. 8 franchises. One draft.'
+              desc: '128 total qualified players (16 per team) enter the MPPL auction pool. 8 franchises. One draft.'
             },
             {
               num: '03',
@@ -88,7 +88,7 @@ export default function QualifyingSection() {
             {
               num: '04',
               title: 'GRAND FINALS',
-              desc: 'One court. One champion. ₹18 Lakhs prize pool. One franchise takes the crown.'
+              desc: 'One court. One champion. ₹18 Lakhs prize pool with ₹10 Lakhs franchise prize money. One franchise takes the crown.'
             }
           ].map((step, i) => (
             <div key={i} style={{
