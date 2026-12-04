@@ -9,24 +9,29 @@ const faqs = [
       'MPPL is open for everyone aged 10 to 60 years — from complete beginners to professional players. All skill levels are welcome.',
   },
   {
-    question: 'Where are the qualifying rounds held?',
+    question: 'Where were the qualifying rounds held?',
     answer:
-      '4 qualifying rounds will be held across 4 different cities in Madhya Pradesh. Exact venues will be announced soon.',
+      'The 2026 qualifying legs were played in Indore (Legs 1 & 4), Bhopal (Leg 2) and Gwalior (Leg 3). All four legs have concluded.',
   },
   {
     question: 'How does the player auction work?',
     answer:
-      'After the qualifying rounds, 128 qualified players are drafted into 8 franchise teams — 16 players per squad — through a live auction where franchises bid with real money + virtual money.',
+      'The 2027 auction takes the 128 qualified players and drafts them into 8 franchise squads — 16 players per squad — through a live bidding process where franchises bid with real money + virtual money.',
+  },
+  {
+    question: 'When is the 2027 player auction?',
+    answer:
+      'The auction follows the completion of the 2026 qualifying legs. Date, venue and the franchise purse breakdown will be announced on our official channels.',
   },
   {
     question: 'What is the total prize pool?',
     answer:
-      'The total prize pool for MPPL 2026 is ₹18 Lac+, including ₹10 Lakhs franchise prize money.',
+      'The total prize pool for the MPPL season is ₹18 Lac+, including ₹10 Lakhs franchise prize money.',
   },
   {
-    question: 'When does MPPL start?',
+    question: 'What happens after the auction?',
     answer:
-      'The qualifying rounds are planned to start in August 2026. Exact dates and registration details will be announced on our social channels.',
+      'Once squads are locked, the 8 franchises move into the MPPL Championship season. Leg results and auction updates are published on this site.',
   },
   {
     question: 'How many categories are there?',

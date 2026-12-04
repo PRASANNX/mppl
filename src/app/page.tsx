@@ -1,6 +1,8 @@
 import Navbar from "@/components/mppl/Navbar";
 import HeroSection from "@/components/mppl/HeroSection";
 import StatsBar from "@/components/mppl/StatsBar";
+import AuctionSection from "@/components/mppl/AuctionSection";
+import TeamsSection from "@/components/mppl/TeamsSection";
 import Leg2WinnersSection from "@/components/mppl/Leg2WinnersSection";
 import AboutSection from "@/components/mppl/AboutSection";
 import FounderSection from "@/components/mppl/FounderSection";
@@ -20,10 +22,12 @@ export default function HomePage() {
       <main className="flex-1 flex flex-col w-full">
         <HeroSection />
         <StatsBar />
-        <Leg2WinnersSection />
+        <AuctionSection />
+        <TeamsSection />
         <AboutSection />
         <FounderSection />
         <QualifyingSection />
+        <Leg2WinnersSection />
         <CategoriesSection />
         <PrizePoolSection />
         <SponsorsSection />

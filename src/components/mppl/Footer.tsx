@@ -4,13 +4,14 @@ import MPPLLogo from './MPPLLogo';
 import Link from 'next/link';
 
 const leagueLinks = [
-  { label: 'Schedule', href: '/#schedule' },
+  { label: '2027 Player Auction', href: '/#auction' },
+  { label: '2026 Leg Schedule', href: '/#schedule' },
   { label: 'Format', href: '/format' },
   { label: 'Rules & Regulations', href: '/rules' }
 ];
 
 const involvedLinks = [
-  { label: 'View All Leg Results', href: '/leg-4-results' },
+  { label: '2026 Leg Results', href: '/leg-4-results' },
   { label: 'Franchise & Sponsor Interest Form', href: 'https://forms.gle/5WBTzz4bEQmgDpF58' },
   { label: 'Partner / WhatsApp Support', href: 'https://wa.me/919109109051' }
 ];
@@ -127,7 +128,7 @@ export default function Footer() {
             © 2026 MPPL. All rights reserved.
           </span>
           <span className="font-dm-sans text-xs text-neon-green/40">
-            #MPPL2026 · #MPPickleball
+            #MPPL2027 · #MPPickleball
           </span>
         </div>
       </div>

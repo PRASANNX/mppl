@@ -53,7 +53,7 @@ export default function AboutSection() {
           {/* Right: Image / Visual */}
           <div className="lg:col-span-5 relative">
             <div className="w-full aspect-[4/5] bg-pure-black border-2 border-neon-orange relative p-8 flex flex-col justify-between shadow-[20px_20px_0px_rgba(255,96,0,1)] overflow-hidden">
-              <div className="font-bebas text-8xl text-neon-orange/20 leading-none z-10">2026</div>
+              <div className="font-bebas text-8xl text-neon-orange/20 leading-none z-10">2027</div>
               
               {/* Big background watermark logo covering the placeholder */}
               <div className="absolute inset-0 flex items-center justify-center p-12 z-0 opacity-100 pointer-events-none">

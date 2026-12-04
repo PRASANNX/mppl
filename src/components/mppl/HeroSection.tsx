@@ -47,11 +47,12 @@ export default function HeroSection() {
             <ul className="space-y-6 font-dm-sans text-xs font-bold uppercase tracking-[3px] text-net-white/90">
               <li className="text-neon-green flex items-center gap-2 mb-2">
                 <span className="w-2 h-2 rounded-full bg-neon-green animate-pulse"></span>
-                Season 2026
+                Season 2027
               </li>
-              <li className="hover:text-neon-green transition-colors cursor-pointer"><Link href="#schedule" className="block w-full">Schedule</Link></li>
+              <li className="hover:text-neon-green transition-colors cursor-pointer"><Link href="#auction" className="block w-full">Auction</Link></li>
               <li className="hover:text-neon-green transition-colors cursor-pointer"><Link href="/format" className="block w-full">Format</Link></li>
               <li className="hover:text-neon-green transition-colors cursor-pointer"><Link href="/rules" className="block w-full">Rules</Link></li>
+              <li className="hover:text-neon-green transition-colors cursor-pointer"><Link href="/leg-4-results" className="block w-full">2026 Results</Link></li>
               <li className="hover:text-neon-green transition-colors cursor-pointer"><Link href="#about" className="block w-full">About</Link></li>
               <li className="hover:text-neon-green transition-colors cursor-pointer"><a href="https://forms.gle/5WBTzz4bEQmgDpF58" target="_blank" rel="noopener noreferrer" className="block w-full">Franchise &amp; Sponsor</a></li>
             </ul>
@@ -68,7 +69,7 @@ export default function HeroSection() {
           <div className="flex items-center gap-4 mb-8">
             <div className="w-12 h-[2px] bg-neon-green"></div>
             <span className="font-dm-sans text-sm font-bold uppercase tracking-[4px] text-neon-green">
-              The Premier Pickleball League
+              2027 Player Auction · The Next Chapter
             </span>
           </div>
 
@@ -76,12 +77,12 @@ export default function HeroSection() {
           <div className="relative">
             {/* Background offset text */}
             <h1 className="absolute top-4 left-4 font-bebas text-[clamp(80px,12vw,180px)] text-transparent leading-[0.85] tracking-tight pointer-events-none select-none z-0" style={{ WebkitTextStroke: '2px rgba(202, 255, 0, 0.1)' }}>
-              MPPL<br />2026
+              MPPL<br />2027
             </h1>
             
             {/* Foreground text */}
             <h1 className="relative font-bebas text-[clamp(80px,12vw,180px)] text-net-white leading-[0.85] tracking-tight z-10 mb-6 uppercase">
-              The <span className="text-neon-green">League</span><br />
+              The <span className="text-neon-green">Auction</span><br />
               Is Here.
             </h1>
           </div>
@@ -91,17 +92,17 @@ export default function HeroSection() {
             <div>
               <div className="flex items-center gap-2 mb-3">
                 <span className="w-2.5 h-2.5 rounded-full bg-neon-green"></span>
-                <span className="font-dm-sans text-xs font-bold uppercase tracking-[3px] text-neon-green">All 4 Qualifying Legs Concluded</span>
+                <span className="font-dm-sans text-xs font-bold uppercase tracking-[3px] text-neon-green">2026 Legs Concluded · 2027 Auction Up Next</span>
               </div>
               <p className="font-dm-sans text-lg text-net-white/90 leading-relaxed">
-                All 4 qualifying legs have concluded! Explore the <span className="text-neon-green font-bold">Leg 1–4 Winners &amp; Runners-Up</span> heading to the official MPPL Player Auction.
+                All 4 qualifying legs are done. <span className="text-neon-green font-bold">128 qualified players</span> now go under the hammer as 8 franchises build their squads for the 2027 season.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
-                  href="/leg-4-results"
+                  href="#auction"
                   className="btn-primary px-7 py-3.5 text-base font-bold shadow-[0_0_20px_rgba(202,255,0,0.4)]"
                 >
-                  View All Results →
+                  Auction Details →
                 </a>
                 <a
                   href="https://forms.gle/5WBTzz4bEQmgDpF58"
@@ -125,11 +126,11 @@ export default function HeroSection() {
               </div>
               <div>
                 <div className="font-bebas text-5xl md:text-7xl text-neon-orange leading-none">8</div>
-                <div className="font-dm-sans text-xs font-bold uppercase tracking-[3px] text-net-white/90 mt-1">Franchise Teams</div>
+                <div className="font-dm-sans text-xs font-bold uppercase tracking-[3px] text-net-white/90 mt-1">Franchises Bidding</div>
               </div>
               <div className="mt-6">
                 <div className="font-bebas text-5xl md:text-7xl text-neon-orange leading-none">128</div>
-                <div className="font-dm-sans text-xs font-bold uppercase tracking-[3px] text-net-white/90 mt-1">Draft Players · 16 Per Team</div>
+                <div className="font-dm-sans text-xs font-bold uppercase tracking-[3px] text-net-white/90 mt-1">Auction Pool · 16 Per Squad</div>
               </div>
             </div>
           </div>

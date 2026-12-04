@@ -12,13 +12,14 @@ type NavLink = {
 };
 
 const navLinks: NavLink[] = [
+  { label: 'Auction 2027', href: '/#auction' },
   {
     label: 'Tournament',
     children: [
       { label: 'Format', href: '/format' },
       { label: 'Rules', href: '/rules' },
-      { label: 'Schedule', href: '/#schedule' },
-      { label: 'Leg 4 Results (Latest)', href: '/leg-4-results' },
+      { label: '2026 Leg Schedule', href: '/#schedule' },
+      { label: 'Leg 4 Results', href: '/leg-4-results' },
       { label: 'Leg 3 Results', href: '/leg-3-results' },
       { label: 'Leg 2 Results', href: '/leg-2-results' },
       { label: 'Leg 1 Results', href: '/leg-1-results' },
@@ -115,10 +116,10 @@ export default function Navbar() {
           {/* Right: CTA + Mobile Hamburger */}
           <div className="flex items-center gap-3">
             <Link
-              href="/leg-4-results"
+              href="/#auction"
               className="hidden sm:inline-flex text-xs font-bold uppercase tracking-wider bg-neon-green text-pure-black hover:bg-net-white px-4 py-2 rounded transition-all shadow-[0_0_15px_rgba(202,255,0,0.35)]"
             >
-              View Results
+              Auction 2027
             </Link>
             <a
               href="https://forms.gle/5WBTzz4bEQmgDpF58"
@@ -244,11 +245,11 @@ export default function Navbar() {
             <div className="w-full h-px bg-net-white/10 my-4"></div>
 
             <Link
-              href="/leg-4-results"
+              href="/#auction"
               onClick={() => setMobileOpen(false)}
               className="w-full text-center font-bebas text-xl px-8 py-4 bg-neon-green text-pure-black hover:bg-net-white transition-colors rounded uppercase tracking-wider mb-3 shadow-[0_0_20px_rgba(202,255,0,0.4)]"
             >
-              View All Results →
+              Auction 2027 →
             </Link>
 
             <a

@@ -36,7 +36,7 @@ const hind = Hind({
 export const metadata: Metadata = {
   title: "MPPL",
   description:
-    "India's most serious regional pickleball league. India's Heart. The Court's Soul. 8 teams fight for one crown.",
+    "India's most serious regional pickleball league. 128 qualified players, 8 franchises and one 2027 Player Auction. India's Heart. The Court's Soul.",
   keywords: [
     "MPPL",
     "Pickleball",

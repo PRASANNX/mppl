@@ -178,7 +178,7 @@ export default function Leg2WinnersSection() {
               <div className="flex items-center gap-3 mb-5">
                 <div className="w-10 h-[2px] bg-neon-green shadow-glow-green" />
                 <span className="font-dm-sans text-xs font-bold uppercase tracking-[5px] text-neon-green">
-                  All 4 Legs — Concluded
+                  2026 Legs — Archive
                 </span>
               </div>
               <h2 className="font-bebas text-[clamp(42px,7vw,80px)] leading-[0.9] text-net-white uppercase tracking-tight">
@@ -194,7 +194,7 @@ export default function Leg2WinnersSection() {
                 </span>
               </h2>
               <p className="font-dm-sans text-base text-net-white/50 mt-3 max-w-md">
-                Winners & runners-up who dominated the court in Leg 2.
+                A look back at the winners &amp; runners-up who dominated the court in Leg 2.
               </p>
             </div>
 

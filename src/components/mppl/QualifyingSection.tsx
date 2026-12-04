@@ -35,7 +35,7 @@ export default function QualifyingSection() {
             letterSpacing: '4px',
             textTransform: 'uppercase',
             color: '#080808'
-          }}>LEAGUE FORMAT</span>
+          }}>THE ROAD TO THE AUCTION</span>
         </div>
 
         <h2 style={{
@@ -45,10 +45,23 @@ export default function QualifyingSection() {
           lineHeight: 1,
           marginBottom: '80px'
         }}>
-          4 ROUNDS.<br />
+          4 LEGS.<br />
           4 CITIES.<br />
-          ONE DESTINATION.
+          ONE AUCTION.
         </h2>
+
+        <p style={{
+          fontFamily: 'DM Sans, sans-serif',
+          fontSize: '18px',
+          fontWeight: 700,
+          color: 'rgba(0,0,0,0.75)',
+          lineHeight: 1.6,
+          maxWidth: '720px',
+          marginTop: '-48px',
+          marginBottom: '80px'
+        }}>
+          The 2026 qualifying legs are complete. Winners and runners-up from every city now head to the auction floor, where franchises build their squads for the 2027 season.
+        </p>
 
         {/* 4 steps */}
         <div style={{
@@ -140,7 +153,7 @@ export default function QualifyingSection() {
             marginBottom: '40px',
             textAlign: 'center',
             letterSpacing: '1px'
-          }}>QUALIFYING SCHEDULE</h3>
+          }}>2026 QUALIFYING LEGS — CONCLUDED</h3>
           
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             
@@ -368,16 +381,16 @@ export default function QualifyingSection() {
               fontFamily: 'Bebas Neue, sans-serif',
               fontSize: '28px',
               color: '#080808'
-            }}>🏓 ALL 4 QUALIFYING LEGS CONCLUDED!</div>
+            }}>🏓 NEXT UP: THE 2027 MPPL PLAYER AUCTION</div>
             <div style={{
               fontFamily: 'DM Sans, sans-serif',
               fontSize: '14px',
               color: 'rgba(0,0,0,0.7)',
               fontWeight: 'bold'
-            }}>All Winners &amp; Runners-Up have qualified for the official MPPL Player Auction. Stay tuned!</div>
+            }}>All winners &amp; runners-up from the 4 legs now enter the auction pool — 128 players, 8 franchises, 16 per squad.</div>
           </div>
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-            <Link href="/leg-4-results" style={{
+            <Link href="#auction" style={{
               background: '#080808',
               color: '#CAFF00',
               border: '2px solid #080808',
@@ -389,8 +402,8 @@ export default function QualifyingSection() {
               cursor: 'pointer',
               textDecoration: 'none',
               fontWeight: 'bold'
-            }}>VIEW ALL RESULTS →</Link>
-            <Link href="/format" style={{
+            }}>AUCTION DETAILS →</Link>
+            <Link href="/leg-4-results" style={{
               background: '#ffffff',
               color: '#080808',
               border: '2px solid #080808',
@@ -401,7 +414,7 @@ export default function QualifyingSection() {
               letterSpacing: '1px',
               cursor: 'pointer',
               textDecoration: 'none'
-            }}>FULL FORMAT & RULES →</Link>
+            }}>VIEW 2026 RESULTS →</Link>
           </div>
         </div>
       </div>

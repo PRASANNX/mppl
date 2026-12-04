@@ -22,12 +22,12 @@ export default function CTASection() {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 bg-pure-black text-neon-green px-4 py-2 rounded-full mb-6">
             <span className="w-2 h-2 rounded-full bg-neon-green"></span>
-            <span className="font-dm-sans text-xs font-black uppercase tracking-[3px]">All 4 Qualifying Legs · Concluded</span>
+            <span className="font-dm-sans text-xs font-black uppercase tracking-[3px]">Season 2027 · Player Auction</span>
           </div>
 
           {/* Main Heading */}
           <h2 className="font-bebas text-[clamp(60px,10vw,140px)] text-pure-black leading-[0.85] uppercase tracking-tighter mb-6">
-            ALL LEGS CONCLUDED
+            THE AUCTION IS NEXT
           </h2>
 
           {/* Divider */}
@@ -35,17 +35,17 @@ export default function CTASection() {
 
           {/* Description */}
           <p className="font-dm-sans text-lg md:text-xl text-pure-black font-bold leading-relaxed max-w-xl mb-12">
-            All 4 qualifying legs across Indore, Bhopal, and Gwalior have concluded! Check out the champions and runners-up heading into the ₹18L+ MPPL Player Auction draft.
+            The 2026 legs are done and 128 qualified players are waiting on the auction board. Get your franchise in the room as 8 squads are built for the 2027 season — with ₹18L+ on the line.
           </p>
 
           {/* Buttons */}
           <div className="flex flex-col sm:flex-row items-center gap-4 mb-8">
             <Link
-              href="/leg-4-results"
+              href="/#auction"
               style={{ background: '#080808', color: '#CAFF00', border: '3px solid #080808' }}
               className="inline-block text-center font-bebas text-2xl px-10 py-5 w-full sm:w-auto uppercase tracking-wide shadow-[8px_8px_0px_rgba(0,0,0,0.35)] hover:bg-net-white hover:text-pure-black transition-all"
             >
-              VIEW ALL RESULTS →
+              AUCTION DETAILS →
             </Link>
             <a
               href="https://forms.gle/5WBTzz4bEQmgDpF58"
@@ -65,7 +65,7 @@ export default function CTASection() {
             </Link>
           </div>
 
-          <a href="https://wa.me/919109109051?text=Hi%21%20I%27m%20interested%20in%20partnering%20with%20MPPL%202026%20as%20a%20sponsor%20or%20franchise%20partner.%20Please%20share%20more%20details.%20%F0%9F%A4%9D" target="_blank" rel="noopener noreferrer" className="font-dm-sans text-xs font-bold uppercase tracking-widest text-pure-black/80 hover:text-pure-black underline">
+          <a href="https://wa.me/919109109051?text=Hi%21%20I%27m%20interested%20in%20partnering%20with%20MPPL%202027%20as%20a%20sponsor%20or%20franchise%20partner.%20Please%20share%20more%20details.%20%F0%9F%A4%9D" target="_blank" rel="noopener noreferrer" className="font-dm-sans text-xs font-bold uppercase tracking-widest text-pure-black/80 hover:text-pure-black underline">
             Or Chat directly with us on WhatsApp →
           </a>
 
